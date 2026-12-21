@@ -20,30 +20,26 @@ Também trabalho com: JavaScript · HTML5 · CSS3 · Angular (em evolução) · 
 <table>
 <tr>
 <td width="50%" valign="top">
-🥋 BJJ API
-API REST para gestão de atletas, equipes e campeonatos de jiu-jítsu, com arquitetura em camadas (controllers, services, repositories e DTOs), testada no Postman e containerizada com Docker.
-Stack: Java 21 • Spring Boot • Spring Data JPA • Hibernate • MySQL • Docker
-🔗 Links: Repositório
+<h3>🥋 <a href="https://github.com/RafahDP/bjj_api">BJJ API</a></h3>
+<p>API REST para gestão de atletas, equipes e campeonatos de jiu-jítsu, com arquitetura em camadas (controllers, services, repositories e DTOs), testada no Postman e containerizada com Docker.</p>
+<p><strong>Stack:</strong> Java 21 • Spring Boot • Spring Data JPA • Hibernate • MySQL • Docker</p>
 </td>
 <td width="50%" valign="top">
-🎟️ EventosTech Backend
-API para gerenciamento de eventos, com cadastro, cupons de desconto, paginação e filtros.
-Stack: Java • Spring Boot • PostgreSQL
-🔗 Links: Repositório
+<h3>🎟️ <a href="https://github.com/RafahDP/EventosTech-Backend">EventosTech Backend</a></h3>
+<p>API para gerenciamento de eventos, com cadastro, cupons de desconto, paginação e filtros.</p>
+<p><strong>Stack:</strong> Java • Spring Boot • PostgreSQL</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-🏥 Instituto Sax Fisio
-Landing page desenvolvida e entregue para uma clínica de fisioterapia, com foco em apresentação profissional, experiência do usuário e responsividade.
-Stack: HTML • CSS • JavaScript
-🔗 Links: Repositório
+<h3>🏥 <a href="https://github.com/RafahDP/Fisioterapeuta-Sandra-Xavier">Instituto Sax Fisio</a></h3>
+<p>Landing page desenvolvida e entregue para uma clínica de fisioterapia, com foco em apresentação profissional, experiência do usuário e responsividade.</p>
+<p><strong>Stack:</strong> HTML • CSS • JavaScript</p>
 </td>
 <td width="50%" valign="top">
-🤫 Shhhpotify (em construção)
-Utilitário em Python que detecta anúncios no Spotify pelo título da janela — sem API, sem login — e baixa só o volume do Spotify durante o anúncio, sem afetar o resto do PC.
-Stack: Python • pygetwindow • pycaw
-🔗 Links: Repositório
+<h3>🤫 <a href="https://github.com/RafahDP/ShhhPotify">Shhhpotify</a> <em>(em construção)</em></h3>
+<p>Utilitário em Python que detecta anúncios no Spotify pelo título da janela — sem API, sem login — e baixa só o volume do Spotify durante o anúncio, sem afetar o resto do PC.</p>
+<p><strong>Stack:</strong> Python • pygetwindow • pycaw</p>
 </td>
 </tr>
 </table>
