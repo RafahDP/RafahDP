@@ -1,97 +1,67 @@
-# 👋 Olá! Eu sou o Rafah de Paula
+👋 Olá! Eu sou o Rafah de Paula
+💻 Desenvolvedor Java Júnior | Spring Boot · APIs REST · Docker
+Graduado em Análise e Desenvolvimento de Sistemas pelo IBMR (2026), com dois anos de atuação em empresas juniores desenvolvendo produtos reais em equipe. Meu foco é backend Java: APIs REST com Spring Boot, persistência com JPA/Hibernate, bancos relacionais e containerização com Docker.
+📍 Rio de Janeiro/RJ · aberto a trabalho remoto ou presencial · disponibilidade para mudança de cidade
+🎯 Objetivo: primeira oportunidade como desenvolvedor júnior (ou trainee), contribuindo em projetos reais enquanto evoluo até me tornar um bom profissional pleno.
 
-💻 **Desenvolvedor Júnior | Graduado em Análise e Desenvolvimento de Sistemas**
-
-Sou graduado em Análise e Desenvolvimento de Sistemas, interessado em desenvolvimento de software e na criação de soluções que transformem ideias em aplicações reais. Atualmente, estou aprofundando meus conhecimentos principalmente em Java e JavaScript, além de desenvolvimento web, bancos de dados e boas práticas de programação.
-
-🎯 **Objetivo:** atuar como Desenvolvedor Júnior, contribuindo em projetos reais enquanto continuo evoluindo tecnicamente.
-
----
-
-## 🛠️ Tecnologias
-
+🛠️ Stack principal
 <p align="left">
   <img src="https://img.shields.io/badge/Java-8B5CF6?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-8B5CF6?style=for-the-badge&logo=javascript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-8B5CF6?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-8B5CF6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-8B5CF6?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-8B5CF6?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-8B5CF6?style=for-the-badge&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/APIs_REST-8B5CF6?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-8B5CF6?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-8B5CF6?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-8B5CF6?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-8B5CF6?style=for-the-badge&logo=git&logoColor=white"/>
 </p>
+Também trabalho com: JavaScript · HTML5 · CSS3 · Angular (em evolução) · TypeScript · Python · Postman · Linux
 
----
-
-## 🚀 Projetos em destaque
-
+🚀 Projetos em destaque
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### 🏥 Clínica Sandra Xavier
-Landing page desenvolvida para uma clínica de fisioterapia, com foco em apresentação profissional, experiência do usuário e responsividade.
-
-* **Stack:** HTML • CSS • JavaScript
-* **🔗 Links:** [Repositório](#) | [Deploy](#)
-
+🥋 BJJ API
+API REST para gestão de atletas, equipes e campeonatos de jiu-jítsu, com arquitetura em camadas (controllers, services, repositories e DTOs), testada no Postman e containerizada com Docker.
+Stack: Java 21 • Spring Boot • Spring Data JPA • Hibernate • MySQL • Docker
+🔗 Links: Repositório
 </td>
 <td width="50%" valign="top">
-
-### 🥋 BJJ Bracket System
-Sistema desenvolvido em Java para estudo de modelagem de entidades, relacionamentos e persistência de dados.
-
-* **Stack:** Java • JPA • Hibernate
-* **🔗 Links:** [Repositório](#)
-
+🎟️ EventosTech Backend
+API para gerenciamento de eventos, com cadastro, cupons de desconto, paginação e filtros.
+Stack: Java • Spring Boot • PostgreSQL
+🔗 Links: Repositório
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### 🚌 Gigantes do Trecho
-Plataforma web para comparação de empresas de transporte rodoviário no trecho Rio de Janeiro ⇆ São Paulo.
-
-* **Stack:** HTML • CSS • JavaScript
-* **🔗 Links:** [Repositório](#)
-
+🏥 Instituto Sax Fisio
+Landing page desenvolvida e entregue para uma clínica de fisioterapia, com foco em apresentação profissional, experiência do usuário e responsividade.
+Stack: HTML • CSS • JavaScript
+🔗 Links: Repositório
 </td>
 <td width="50%" valign="top">
-
-### 🐍 Estudando Python
-Repositório criado para registrar minha evolução nos estudos de Python, reunindo exercícios, testes e práticas realizadas durante o aprendizado.
-
-* **Stack:** Python
-* **🔗 Links:** [Repositório](#)
-
+🤫 Shhhpotify (em construção)
+Utilitário em Python que detecta anúncios no Spotify pelo título da janela — sem API, sem login — e baixa só o volume do Spotify durante o anúncio, sem afetar o resto do PC.
+Stack: Python • pygetwindow • pycaw
+🔗 Links: Repositório
 </td>
 </tr>
 </table>
+Em evolução: front-end em Angular para a BJJ API (angular_bjj_frontend) — listagem e cadastro de atletas funcionando, integração com a API a caminho.
 
----
+💼 Experiência
+Nexus Profissional (empresa júnior, 2024–2026) — desenvolvedor backend e um dos líderes de uma plataforma de empregabilidade com análise de currículos por IA, hoje em uso real. Finalista nacional do Shark Hub (Ânima).
+MenteViva (empresa júnior, 2024–2026) — web designer/desenvolvedor; prototipação de app de acessibilidade acadêmica para pessoas neurodivergentes, com artigo científico publicado.
 
-## 📚 Atualmente estudando
-
-* ☕ **Java**
-* 🟨 **JavaScript**
-* 🐍 **Python**
-* 🗄️ **SQL e Banco de Dados**
-* 🧱 **Estrutura e organização de projetos**
-* 🧠 **Boas práticas de programação**
-* 🔄 **Git e GitHub**
-
----
-
-## 🌐 Conecte-se comigo
-
+🌐 Conecte-se comigo
 <p align="left">
-  <a href="https://github.com/RafahDP">
-    <img src="https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/rafah-de-paula-5270b6253/">
+  <a href="https://www.linkedin.com/in/profissional-rafah-de-paula">
     <img src="https://img.shields.io/badge/LinkedIn-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
+  <a href="https://www.instagram.com/rp.connected">
+    <img src="https://img.shields.io/badge/Instagram-8B5CF6?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
 </p>
-
 <p align="center">
   <i>🚀 Sempre aprendendo, sempre construindo.</i>
 </p>
